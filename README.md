@@ -1,6 +1,6 @@
-# E-commerce White Label
+# Ateliê Lena Dias
 
-Aplicação white label de delivery/e-commerce com vitrine pública, carrinho, checkout via WhatsApp, painel administrativo, gestão de produtos, categorias, pedidos, áreas de entrega e upload de imagens via Cloudinary.
+Loja online de quadros e obras decorativas da Ateliê Lena Dias, com vitrine pública, carrinho, checkout via WhatsApp, painel administrativo, gestão de produtos, categorias, pedidos, áreas de entrega e upload de imagens via Cloudinary.
 
 Para criar uma nova marca, siga o guia [WHITE_LABEL_REBRANDING.md](WHITE_LABEL_REBRANDING.md).
 
@@ -30,7 +30,7 @@ Configure `backend/.env` antes de iniciar:
 ```env
 APP_ENV=development
 MONGO_URL=mongodb://localhost:27017
-DB_NAME=adega_delivery
+DB_NAME=atelie_lena_dias
 JWT_SECRET=replace-with-a-random-64-character-secret
 ADMIN_EMAIL=admin@example.com
 ADMIN_PASSWORD=replace-with-a-strong-admin-password

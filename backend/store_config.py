@@ -3,28 +3,28 @@
 For a new store, this is the main file to edit for brand identity:
 name, logo, colors, banner, WhatsApp, Pix, address and public domain.
 
-Example for a frame store:
-- name: "Galeria dos Quadros"
-- tagline: "Quadros decorativos para transformar seus ambientes"
-- primary_color / secondary_color: brand palette
-- banner_url: hero image showing frames/wall art
+Current store:
+- name: "Ateliê Lena Dias"
+- tagline: "Arte autoral para transformar ambientes"
+- primary_color / secondary_color: warm gallery palette
+- banner_url: hero image showing wall art and decorated interiors
 """
 
 STORE_CONFIG = {
-    "name": "Adega do Vinho",
-    "tagline": "Os melhores rótulos entregues na sua porta",
-    "search_placeholder": "Buscar produtos...",
+    "name": "Ateliê Lena Dias",
+    "tagline": "Arte autoral para transformar ambientes",
+    "search_placeholder": "Buscar quadros e peças decorativas...",
     "logo_url": "",  # leave empty to render text logo
-    "primary_color": "#722F37",  # Bordeaux
-    "secondary_color": "#C89F53",  # Cork gold
-    "whatsapp_number": "5511999990000",  # international format, digits only
-    "address": "Rua das Vinhas, 123 - Centro, São Paulo - SP",
-    "pix_key": "contato@adegadovinho.com.br",
-    "pix_key_type": "E-mail",
-    "banner_url": "https://images.unsplash.com/photo-1578911373434-0cb395d2cbfb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHw0fHx3aW5lJTIwY2VsbGFyJTIwc3RvcmUlMjBpbnRlcmlvcnxlbnwwfHx8fDE3ODE1MzM0OTF8MA&ixlib=rb-4.1.0&q=85",
-    "public_domain": "https://example.com",
+    "primary_color": "#2F2A26",
+    "secondary_color": "#C8A86A",
+    "whatsapp_number": "5511984122002",  # international format, digits only
+    "address": "Ateliê Lena Dias - São Paulo - SP",
+    "pix_key": "lucasrgiaquinto@gmail.com",
+    "pix_key_type": "lucasrgiaquinto@gmail.com",
+    "banner_url": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85",
+    "public_domain": "",
     "currency_symbol": "R$",
     "currency_code": "BRL",
-    "delivery_note": "Entrega em até 60min na sua região",
-    "checkout_note": "Seu pedido será aberto no WhatsApp da loja já preenchido.",
+    "delivery_note": "Entrega combinada para quadros e peças decorativas.",
+    "checkout_note": "Seu pedido será aberto no WhatsApp do ateliê já preenchido.",
 }
